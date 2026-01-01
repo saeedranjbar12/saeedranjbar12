@@ -18,6 +18,9 @@ color: #2e7d32;
 .paper-link {
 display: inline-flex;
 align-items: center;
+vertical-align: middle;
+line-height: 1;
+margin-top: 8px;
 padding: 5px 10px;
 background: #f5f5f5;
 border-radius: 4px;
@@ -35,6 +38,12 @@ transform: translateY(-1px);
 .paper-link i {
 margin-right: 5px;
 color: #2e7d32; /* Changed to Green */
+}
+
+/* Hide specific icons inside paper buttons: remove GitHub and paper (archive) symbols */
+.paper-link i.fab.fa-github,
+.paper-link i.fas.fa-archive {
+  display: none;
 }
 
 .social-link {
@@ -77,21 +86,21 @@ color: #1b5e20;
 <p style="text-align:center">
 <name>Saeed Ranjbar Alvar</name>
 </p>
-I am an Staff AI Researcher at Huawei Technologies Canada.  I completed my research at Simon Fraser University (SFU) under supervision of <a href="https://www.sfu.ca/~ibajic/">Prof. Ivan V. Bajić</a>, where I worked on collaborative intelligence and compressed vision.
-Currently, I am exploring topics in large multimodal models, including their general capabilities and their understanding of real-world scenarios such as autonomous driving.
+I am a Staff AI Researcher at Huawei Technologies Canada. I completed my Ph.D. at Simon Fraser University (SFU) under the supervision of <a href="https://www.sfu.ca/~ibajic/">Prof. Ivan V. Bajić</a>, where my research focused on the intersection of deep learning and compression.
+Currently, I am exploring topics in large multimodal models, including their general capabilities and their understanding of real-world scenarios such as autonomous driving and embodied AI agents.
 </p>
 
 <p style="text-align:center">
-            <a href="mailto:sranjbar@sfu.ca" class="social-link"> <i class="fas fa-envelope"></i>
+            <a href="https://www.linkedin.com/in/saeed-ranjbar-alvar-6a010a29/" class="social-link" target="_blank" rel="noopener noreferrer" title="LinkedIn"> <i class="fab fa-linkedin"></i>
             </a> &nbsp;&nbsp;
             <a href="https://scholar.google.com/citations?hl=en&user=Br6JECEAAAAJ" class="social-link"> <i class="fas fa-graduation-cap"></i>
-            </a> 
+            </a>
           </p>
 
         </td>
         <td style="padding:2.5%;width:40%;max-width:40%">
           <!-- Placeholder for profile image -->
-          <img style="width:100%;max-width:100%;border-radius:8px;box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);" alt="profile photo" src="images/profile_placeholder.jpg">
+          <img style="width:70%;max-width:70%;border-radius:8px;box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);" alt="profile photo" src="images/saeed_portrait.jpg">
         </td>
         
       </tr>
@@ -99,19 +108,44 @@ Currently, I am exploring topics in large multimodal models, including their gen
 <tbody>
 <tr>
 <td style="padding:20px;width:100%;vertical-align:middle">
-<heading>Core Focus Areas</heading>
-<p>
-I focus on <font color="#078CDD"><b>compressed vision</b></font>, <font color="#078CDD"><b>collaborative intelligence</b></font>, and <font color="#078CDD"><b>generative AI reliability</b></font>. I am broadly interested in:
-</p>
-<ul>
-<li><b>Collaborative Intelligence:</b> Splitting deep neural networks between edge and cloud to optimize inference under bandwidth constraints.</li>
-<li><b>Compressed Vision:</b> Designing compression standards and feature extraction methods tailored for machine consumption rather than human visual perception.</li>
-<li><b>Generative AI & Security:</b> Developing methods for watermarking, diversity pruning, and privacy preservation in large multimodal models.</li>
-</ul>
-</td>
-</tr>
-</tbody>
 
+<section id="research-experience">
+  <h2>Research Experience</h2>
+  <ul>
+    <li>
+      <strong>Large Multimodal Models:</strong>
+      Investigating general capabilities, efficiency, and real-world understanding, with a focus on applications such as autonomous driving.
+    </li>
+    <li>
+      <strong>Large Language Models:</strong>
+      Research on improving model efficiency and deployment on Neural Processing Units (NPUs).
+    </li>
+    <li>
+      <strong>Watermarking:</strong>
+      Developing robust watermarking techniques for image generation models and enhancing the capacity of general-purpose dataset watermarking.
+    </li>
+    <li>
+      <strong>Blockchain:</strong>
+      Designing NFT-based data marketplaces with end-to-end traceability.
+    </li>
+    <li>
+      <strong>AI-Based Compression:</strong>
+      Developing multi-task image compression systems that jointly support multiple downstream tasks while maintaining high compression efficiency.
+    </li>
+    <li>
+      <strong>Collaborative Intelligence:</strong>
+      Exploring edge–cloud partitioning of deep neural networks to optimize inference performance under bandwidth constraints.
+    </li>
+    <li>
+      <strong>Compressed Vision:</strong>
+      Designing compression standards and feature extraction methods optimized for machine perception rather than human visual quality.
+    </li>
+    <li>
+      <strong>Image and Video Compression:</strong>
+      Proposing novel spatial prediction techniques to improve the coding efficiency of modern video coding standards.
+    </li>
+  </ul>
+</section>
 
     
     <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20"><tbody>
@@ -126,17 +160,17 @@ I focus on <font color="#078CDD"><b>compressed vision</b></font>, <font color="#
     <table width="100%" align="center" border="0" cellpadding="20"><tbody>
       <tr>
         <td style="padding:20px;width:25%;vertical-align:middle">
-            <div class="placeholder-thumb"><i class="fas fa-road"></i></div>
+          <img src="images/tad_with_bgc.png" width="300" height="165" style="object-fit:cover; border-radius:4px;" alt="From segments to scenes thumbnail">
         </td>
         <td style="padding:20px;width:75%;vertical-align:middle">
           <strong>From segments to scenes: Temporal understanding in autonomous driving via vision-language models</strong>
           <br><br>
-          K Cannons, <strong>S. Ranjbar Alvar</strong>, M A Hossain, A Rezaei, M Akbari, et al.
+          K. Cannons, <strong>S. Ranjbar Alvar</strong>, M. A. Hossain, A. Rezaei, M. Gholami, A. Heidarikhazaei, Z. Weimin, Y. Zhang, M. Akbari
           <br>
           <em>arXiv preprint, 2025</em>
           <br>
-          <a href="https://arxiv.org/abs/2512.05277" class="paper-link"> <i class="fa-brands fa-arxiv"></i> arXiv </a>
-          <a href="#" class="paper-link"> <i class="fab fa-github"></i> Code </a>
+          <a href="https://arxiv.org/abs/2512.05277" class="paper-link"> <i class="fa-brands fa-arxiv"></i> Paper </a>
+          <a href="https://github.com/vbdi/tad_bench" class="paper-link"> <i class="fab fa-github"></i> Code </a>
         </td>
       </tr>
     </tbody></table>
@@ -144,35 +178,53 @@ I focus on <font color="#078CDD"><b>compressed vision</b></font>, <font color="#
     <table width="100%" align="center" border="0" cellpadding="20"><tbody>
       <tr>
         <td style="padding:20px;width:25%;vertical-align:middle">
-            <img src="images/divprune.jpg" width="300" height="165" style="object-fit:cover; border-radius:4px;">
+            <img src="images/divprune_with_bgc.png" width="300" height="165" style="object-fit:cover; border-radius:4px;">
         </td>
         <td style="padding:20px;width:75%;vertical-align:middle">
           <strong>Divprune: Diversity-based visual token pruning for large multimodal models</strong>
           <br><br>
-          <strong>Saeed Ranjbar Alvar</strong>, G Singh, M Akbari, Y Zhang
+          <strong>S. Ranjbar Alvar</strong>, G. Singh, M. Akbari, Y. Zhang
           <br>
-          <em>CVPR 2025</em>
+          <em>2025 Computer Vision and Pattern Recognition Conference (CVPR)</em>
           <br>
-          <a href="https://arxiv.org/abs/2503.02175" class="paper-link"> <i class="fa-brands fa-arxiv"></i> arXiv </a>
+          <a href="https://arxiv.org/abs/2503.02175" class="paper-link"> <i class="fa-brands fa-arxiv"></i> Paper </a>
           <a href="https://github.com/vbdi/divprune" class="paper-link"> <i class="fab fa-github"></i> Code </a>
         </td> 
       </tr>
     </tbody></table>  
 
-    <!-- 2024 -->
     <table width="100%" align="center" border="0" cellpadding="20"><tbody>
       <tr>
         <td style="padding:20px;width:25%;vertical-align:middle">
-            <img src="images/lawa.jpg" width="300" height="165" style="object-fit:cover; border-radius:4px;">
+            <img src="images/amuse_with_bgc.png" width="300" height="165" style="object-fit:cover; border-radius:4px;">
+        </td>
+        <td style="padding:20px;width:75%;vertical-align:middle">
+          <strong>AMUSE: Adaptive multi-segment encoding for dataset watermarking</strong>
+          <br><br>
+          <strong>S. Ranjbar Alvar</strong>, M. Akbari, D. Yue, Y. Zhang
+          <br>
+          <em>2025 IEEE International Conference on Multimedia and Expo (ICME)</em>
+          <br>
+          <a href="https://arxiv.org/abs/2403.05628" class="paper-link"> <i class="fa-brands fa-arxiv"></i> Paper </a>
+          <a href="https://github.com/vbdi/amuse" class="paper-link"> <i class="fab fa-github"></i> Code </a>
+        </td>
+      </tr>
+    </tbody></table>
+
+    <!-- 2024 -->  
+    <table width="100%" align="center" border="0" cellpadding="20"><tbody>
+      <tr>
+        <td style="padding:20px;width:25%;vertical-align:middle">
+            <img src="images/lawa_with_bgc.png" width="300" height="165" style="object-fit:cover; border-radius:4px;">
         </td>
         <td style="padding:20px;width:75%;vertical-align:middle">
           <strong>Lawa: Using latent space for in-generation image watermarking</strong>
           <br><br>
-          A Rezaei, M Akbari, <strong>Saeed Ranjbar Alvar</strong>, A Fatemi, Y Zhang
+          A. Rezaei, M. Akbari, <strong>S. Ranjbar Alvar</strong>, A. Fatemi, Y. Zhang
           <br>
-          <em>European Conference on Computer Vision (ECCV), 2024</em>
+          <em>2024 European Conference on Computer Vision (ECCV)</em>
           <br>
-          <a href="https://arxiv.org/abs/2408.05868" class="paper-link"> <i class="fa-brands fa-arxiv"></i> arXiv </a>
+          <a href="https://arxiv.org/abs/2408.05868" class="paper-link"> <i class="fa-brands fa-arxiv"></i> Paper </a>
           <a href="https://github.com/vbdi/LaWa" class="paper-link"> <i class="fab fa-github"></i> Code </a>
         </td> 
       </tr>
@@ -182,35 +234,16 @@ I focus on <font color="#078CDD"><b>compressed vision</b></font>, <font color="#
     <table width="100%" align="center" border="0" cellpadding="20"><tbody>
       <tr>
         <td style="padding:20px;width:25%;vertical-align:middle">
-            <div class="placeholder-thumb"><i class="fas fa-water"></i></div>
-        </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
-          <strong>AMUSE: Adaptive multi-segment encoding for dataset watermarking</strong>
-          <br><br>
-          <strong>Saeed Ranjbar Alvar</strong>, M Akbari, D Yue, Y Zhang
-          <br>
-          <em>arXiv preprint, 2024</em>
-          <br>
-          <a href="https://arxiv.org/abs/2403.05628" class="paper-link"> <i class="fa-brands fa-arxiv"></i> arXiv </a>
-          <a href="https://github.com/vbdi/amuse" class="paper-link"> <i class="fab fa-github"></i> Code </a>
-        </td>
-      </tr>
-    </tbody></table>
-
-    <table width="100%" align="center" border="0" cellpadding="20"><tbody>
-      <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-            <div class="placeholder-thumb"><i class="fas fa-filter"></i></div>
+            <img src="images/selective_compress_with_bgc.png" width="300" height="165" style="object-fit:cover; border-radius:4px;">
         </td>
         <td style="padding:20px;width:75%;vertical-align:middle">
           <strong>Compressive feature selection for remote visual multi-task inference</strong>
           <br><br>
           <strong>Saeed Ranjbar Alvar</strong>, Ivan V. Bajić
           <br>
-          <em>arXiv preprint, 2024</em>
+          <em>2024 IEEE International Conference on Multimedia and Expo Workshops (ICMEW)</em>
           <br>
-          <a href="https://arxiv.org/abs/2405.09077" class="paper-link"> <i class="fa-brands fa-arxiv"></i> arXiv </a>
-          <a href="#" class="paper-link"> <i class="fab fa-github"></i> Code </a>
+          <a href="https://arxiv.org/abs/2405.09077" class="paper-link"> <i class="fa-brands fa-arxiv"></i> Paper </a>
         </td>
       </tr>
     </tbody></table>
@@ -218,17 +251,17 @@ I focus on <font color="#078CDD"><b>compressed vision</b></font>, <font color="#
     <table width="100%" align="center" border="0" cellpadding="20"><tbody>
       <tr>
         <td style="padding:20px;width:25%;vertical-align:middle">
-            <img src="images/nft_watermark.jpg" width="300" height="150" style="object-fit:cover; border-radius:4px;">
+            <img src="images/NFT_with_bgc.png" width="300" height="150" style="object-fit:cover; border-radius:4px;">
         </td>
         <td style="padding:20px;width:75%;vertical-align:middle">
           <strong> Nft-based data marketplace with digital watermarking </strong>
           <br><br>
-          <strong>Saeed Ranjbar Alvar</strong>, M Akbari, D Yue, Y Zhang
+          <strong>S. Ranjbar Alvar</strong>, M Akbari, D Yue, Y Zhang
           <br>
-          <em>ACM SIGKDD Conference on Knowledge Discovery and Data Mining, 2023</em>
+          <em>2023 ACM SIGKDD Conference on Knowledge Discovery and Data Mining</em>
           <br>
           <a href="https://dl.acm.org/doi/10.1145/3580305.3599876" class="paper-link"> <i class="fas fa-archive"></i> Paper </a>
-          <a href="#" class="paper-link"> <i class="fab fa-github"></i> Code </a>
+          <a href="https://developer.huaweicloud.com/develop/aigallery/notebook/detail?id=d46d68ac-2e75-42c3-9c11-295a13f5c2c1" class="paper-link"> <i class="fab fa-github"></i> Code </a>
         </td>
       </tr>
     </tbody></table>  
@@ -239,17 +272,16 @@ I focus on <font color="#078CDD"><b>compressed vision</b></font>, <font color="#
     <table width="100%" align="center" border="0" cellpadding="20"><tbody>
       <tr>
         <td style="padding:20px;width:25%;vertical-align:middle">
-            <img src="images/privacy_license.jpg" width="300" height="130" style="object-fit:cover; border-radius:4px;">
+            <img src="images/lp_with_bgc.png" width="300" height="130" style="object-fit:cover; border-radius:4px;">
         </td>
         <td style="padding:20px;width:75%;vertical-align:middle">
           <strong>License plate privacy in collaborative visual analysis of traffic scenes</strong>
           <br><br>
-          <strong>Saeed Ranjbar Alvar</strong>, K Uyanik, Ivan V. Bajić
+          <strong>Saeed Ranjbar Alvar</strong>, Korcan Uyanik, Ivan V. Bajić
           <br>
-          <em>IEEE 5th International Conference on Multimedia Information Processing and Retrieval (MIPR), 2022</em>  
+          <em>2022 IEEE 5th International Conference on Multimedia Information Processing and Retrieval (MIPR)</em>  
           <br>
-          <a href="https://arxiv.org/abs/2205.01724" class="paper-link"> <i class="fa-brands fa-arxiv"></i> arXiv </a>
-          <a href="#" class="paper-link"> <i class="fab fa-github"></i> Code </a>
+          <a href="https://arxiv.org/abs/2205.01724" class="paper-link"> <i class="fa-brands fa-arxiv"></i> Paper </a>
         </td>
       </tr>
     </tbody></table>
@@ -257,17 +289,16 @@ I focus on <font color="#078CDD"><b>compressed vision</b></font>, <font color="#
     <table width="100%" align="center" border="0" cellpadding="20"><tbody>
       <tr>
         <td style="padding:20px;width:25%;vertical-align:middle">
-            <div class="placeholder-thumb"><i class="fas fa-file-image"></i></div>
+            <img src="images/joint_denoise_with_bgc.png" width="300" height="130" style="object-fit:cover; border-radius:4px;">
         </td>
         <td style="padding:20px;width:75%;vertical-align:middle">
           <strong>Joint image compression and denoising via latent-space scalability</strong>
           <br><br>
-          <strong>Saeed Ranjbar Alvar</strong>, M Ulhaq, H Choi, Ivan V. Bajić
+          <strong>S. Ranjbar Alvar</strong>, M. Ulhaq, H Choi, I. V. Bajić
           <br>
           <em>Frontiers in Signal Processing 2, 2022</em>
           <br>
           <a href="https://www.frontiersin.org/journals/signal-processing/articles/10.3389/frsip.2022.932873/full" class="paper-link"> <i class="fas fa-archive"></i> Paper </a>
-          <a href="#" class="paper-link"> <i class="fab fa-github"></i> Code </a>
         </td>
       </tr>
     </tbody></table>
@@ -276,7 +307,7 @@ I focus on <font color="#078CDD"><b>compressed vision</b></font>, <font color="#
     <table width="100%" align="center" border="0" cellpadding="20"><tbody>
       <tr>
         <td style="padding:20px;width:25%;vertical-align:middle">
-            <div class="placeholder-thumb"><i class="fas fa-camera"></i></div>
+            <img src="images/noise_gen_with_bgc.png" width="300" height="130" style="object-fit:cover; border-radius:4px;">
         </td>
         <td style="padding:20px;width:75%;vertical-align:middle">
           <strong>Practical noise simulation for RGB images</strong>
@@ -285,8 +316,8 @@ I focus on <font color="#078CDD"><b>compressed vision</b></font>, <font color="#
           <br>
           <em>arXiv preprint, 2022</em>
           <br>
-          <a href="https://arxiv.org/abs/2201.12773" class="paper-link"> <i class="fa-brands fa-arxiv"></i> arXiv </a>
-          <a href="#" class="paper-link"> <i class="fab fa-github"></i> Code </a>
+          <a href="https://arxiv.org/abs/2201.12773" class="paper-link"> <i class="fa-brands fa-arxiv"></i> Paper </a>
+          <a href="https://github.com/SFU-Multimedia-Lab/noise_generator" class="paper-link"> <i class="fab fa-github"></i> Code </a>
         </td>
       </tr>
     </tbody></table>
@@ -294,17 +325,16 @@ I focus on <font color="#078CDD"><b>compressed vision</b></font>, <font color="#
     <table width="100%" align="center" border="0" cellpadding="20"><tbody>
       <tr>
         <td style="padding:20px;width:25%;vertical-align:middle">
-            <div class="placeholder-thumb"><i class="fas fa-user-secret"></i></div>
+            <img src="images/mia_with_bgc.png" width="300" height="130" style="object-fit:cover; border-radius:4px;">
         </td>
         <td style="padding:20px;width:75%;vertical-align:middle">
           <strong>Membership privacy protection for image translation models via adversarial knowledge distillation</strong>
           <br><br>
-          <strong>Saeed Ranjbar Alvar</strong>, L Wang, J Pei, Y Zhang
+          <strong>S. Ranjbar Alvar</strong>, L. Wang, J. Pei, Y. Zhang
           <br>
           <em>arXiv preprint arXiv:2203.05212, 2022</em>
           <br>
-          <a href="https://arxiv.org/abs/2203.05212" class="paper-link"> <i class="fa-brands fa-arxiv"></i> arXiv </a>
-          <a href="#" class="paper-link"> <i class="fab fa-github"></i> Code </a>
+          <a href="https://arxiv.org/abs/2203.05212" class="paper-link"> <i class="fa-brands fa-arxiv"></i> Paper </a>
         </td>
       </tr>
     </tbody></table>
@@ -313,7 +343,7 @@ I focus on <font color="#078CDD"><b>compressed vision</b></font>, <font color="#
     <table width="100%" align="center" border="0" cellpadding="20"><tbody>
       <tr>
         <td style="padding:20px;width:25%;vertical-align:middle">
-            <img src="images/pareto.jpg" width="300" height="150" style="object-fit:cover; border-radius:4px;">
+            <img src="images/pareto_with_bgc.png" width="300" height="150" style="object-fit:cover; border-radius:4px;">
         </td>
         <td style="padding:20px;width:75%;vertical-align:middle">
           <strong>Pareto-optimal bit allocation for collaborative intelligence</strong>
@@ -322,8 +352,7 @@ I focus on <font color="#078CDD"><b>compressed vision</b></font>, <font color="#
           <br>
           <em>IEEE Transactions on Image Processing (TIP), 2021</em>
           <br>
-          <a href="https://arxiv.org/abs/2009.12430" class="paper-link"> <i class="fa-brands fa-arxiv"></i> arXiv </a>
-          <a href="#" class="paper-link"> <i class="fab fa-github"></i> Code </a>
+          <a href="https://arxiv.org/abs/2009.12430" class="paper-link"> <i class="fa-brands fa-arxiv"></i> Paper </a>
         </td>
       </tr>
     </tbody></table>
@@ -340,8 +369,7 @@ I focus on <font color="#078CDD"><b>compressed vision</b></font>, <font color="#
           <br>
           <em>International Conference on Visual Communications and Image Processing (VCIP), 2021</em>
           <br>
-          <a href="#" class="paper-link"> <i class="fas fa-archive"></i> Paper </a>
-          <a href="#" class="paper-link"> <i class="fab fa-github"></i> Code </a>
+          <a href="https://ieeexplore.ieee.org/document/9675357" class="paper-link"> <i class="fas fa-archive"></i> Paper </a>
         </td>
       </tr>
     </tbody></table>
@@ -354,12 +382,11 @@ I focus on <font color="#078CDD"><b>compressed vision</b></font>, <font color="#
         <td style="padding:20px;width:75%;vertical-align:middle">
           <strong>A dataset of labelled objects on raw video sequences</strong>
           <br><br>
-          H Choi, E Hosseini, <strong>Saeed Ranjbar Alvar</strong>, RA Cohen, Ivan V. Bajić
+          H. Choi, E. Hosseini, <strong>S. Ranjbar Alvar</strong>, R. A. Cohen, I. V. Bajić
           <br>
           <em>Data in brief 34, 2021</em>
           <br>
-          <a href="#" class="paper-link"> <i class="fas fa-archive"></i> Paper </a>
-          <a href="#" class="paper-link"> <i class="fab fa-github"></i> Code </a>
+          <a href="https://www.sciencedirect.com/science/article/pii/S2352340920315808" class="paper-link"> <i class="fas fa-archive"></i> Paper </a>
         </td>
       </tr>
     </tbody></table>
@@ -377,26 +404,7 @@ I focus on <font color="#078CDD"><b>compressed vision</b></font>, <font color="#
           <br>
           <em>IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2020</em>
           <br>
-          <a href="https://arxiv.org/abs/2002.07048" class="paper-link"> <i class="fa-brands fa-arxiv"></i> arXiv </a>
-          <a href="#" class="paper-link"> <i class="fab fa-github"></i> Code </a>
-        </td>
-      </tr>
-    </tbody></table>
-
-    <table width="100%" align="center" border="0" cellpadding="20"><tbody>
-      <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-            <div class="placeholder-thumb"><i class="fas fa-database"></i></div>
-        </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
-          <strong>SFU-HW-Objects-v1: Object labelled dataset on raw video sequences</strong>
-          <br><br>
-          H Choi, E Hosseini, <strong>Saeed Ranjbar Alvar</strong>, R Cohen, I Bajić, A Karabutov
-          <br>
-          <em>Traffic 2560 (150), 2020</em>
-          <br>
-          <a href="#" class="paper-link"> <i class="fas fa-archive"></i> Paper </a>
-          <a href="#" class="paper-link"> <i class="fab fa-github"></i> Code </a>
+          <a href="https://arxiv.org/abs/2002.07048" class="paper-link"> <i class="fa-brands fa-arxiv"></i> Paper </a>
         </td>
       </tr>
     </tbody></table>
@@ -405,7 +413,7 @@ I focus on <font color="#078CDD"><b>compressed vision</b></font>, <font color="#
     <table width="100%" align="center" border="0" cellpadding="20"><tbody>
       <tr>
         <td style="padding:20px;width:25%;vertical-align:middle">
-            <img src="images/multitask_comp.jpg" width="300" height="150" style="object-fit:cover; border-radius:4px;">
+            <div class="placeholder-thumb"><i class="fas fa-code"></i></div>
         </td>
         <td style="padding:20px;width:75%;vertical-align:middle">
           <strong>Multi-task learning with compressible features for collaborative intelligence</strong>
@@ -414,8 +422,8 @@ I focus on <font color="#078CDD"><b>compressed vision</b></font>, <font color="#
           <br>
           <em>IEEE International Conference on Image Processing (ICIP), 2019</em>
           <br>
-          <a href="https://arxiv.org/abs/1902.05179" class="paper-link"> <i class="fa-brands fa-arxiv"></i> arXiv </a>
-          <a href="#" class="paper-link"> <i class="fab fa-github"></i> Code </a>
+          <a href="https://arxiv.org/abs/1902.05179" class="paper-link"> <i class="fa-brands fa-arxiv"></i> Paper </a>
+          <a href="https://github.com/saeedranjbar12/mtlcfci" class="paper-link"> <i class="fab fa-github"></i> Code </a>
         </td>
       </tr>
     </tbody></table>
@@ -428,12 +436,11 @@ I focus on <font color="#078CDD"><b>compressed vision</b></font>, <font color="#
         <td style="padding:20px;width:75%;vertical-align:middle">
           <strong>FDDB-360: Face detection in 360-degree fisheye images</strong>
           <br><br>
-          J Fu, <strong>Saeed Ranjbar Alvar</strong>, I Bajic, R Vaughan
+          J. Fu, <strong>S. Ranjbar Alvar</strong>, I. V. Bajic, R. Vaughan
           <br>
           <em>IEEE Conference on Multimedia Information Processing and Retrieval (MIPR), 2019</em>
           <br>
-          <a href="#" class="paper-link"> <i class="fas fa-archive"></i> Paper </a>
-          <a href="#" class="paper-link"> <i class="fab fa-github"></i> Code </a>
+          <a href="https://arxiv.org/abs/1902.02777" class="paper-link"> <i class="fas fa-archive"></i> Paper </a>
         </td>
       </tr>
     </tbody></table>
@@ -442,7 +449,7 @@ I focus on <font color="#078CDD"><b>compressed vision</b></font>, <font color="#
     <table width="100%" align="center" border="0" cellpadding="20"><tbody>
       <tr>
         <td style="padding:20px;width:25%;vertical-align:middle">
-            <img src="images/mv_yolo.jpg" width="300" height="150" style="object-fit:cover; border-radius:4px;">
+            <div class="placeholder-thumb"><i class="fas fa-terminal"></i></div>
         </td>
         <td style="padding:20px;width:75%;vertical-align:middle">
           <strong>MV-YOLO: Motion vector-aided tracking by semantic object detection</strong>
@@ -451,8 +458,7 @@ I focus on <font color="#078CDD"><b>compressed vision</b></font>, <font color="#
           <br>
           <em>IEEE International Workshop on Multimedia Signal Processing (MMSP), 2018</em>
           <br>
-          <a href="https://arxiv.org/abs/1805.00107" class="paper-link"> <i class="fa-brands fa-arxiv"></i> arXiv </a>
-          <a href="#" class="paper-link"> <i class="fab fa-github"></i> Code </a>
+          <a href="https://arxiv.org/abs/1805.00107" class="paper-link"> <i class="fa-brands fa-arxiv"></i> Paper </a>
         </td>
       </tr>
     </tbody></table>
@@ -460,17 +466,16 @@ I focus on <font color="#078CDD"><b>compressed vision</b></font>, <font color="#
     <table width="100%" align="center" border="0" cellpadding="20"><tbody>
       <tr>
         <td style="padding:20px;width:25%;vertical-align:middle">
-            <img src="images/hevc_face.jpg" width="300" height="150" style="object-fit:cover; border-radius:4px;">
+            <div class="placeholder-thumb"><i class="fas fa-folder-open"></i></div>
         </td>
         <td style="padding:20px;width:75%;vertical-align:middle">
           <strong>Can you tell a face from a HEVC bitstream?</strong>
           <br><br>
-          <strong>Saeed Ranjbar Alvar</strong>, H Choi, Ivan V. Bajić
+          <strong>S. Ranjbar Alvar</strong>, H. Choi, I. V. Bajić
           <br>
           <em>IEEE Conference on Multimedia Information Processing and Retrieval (MIPR), 2018</em>
           <br>
-          <a href="https://arxiv.org/abs/1709.02993" class="paper-link"> <i class="fa-brands fa-arxiv"></i> arXiv </a>
-          <a href="#" class="paper-link"> <i class="fab fa-github"></i> Code </a>
+          <a href="https://arxiv.org/abs/1709.02993" class="paper-link"> <i class="fa-brands fa-arxiv"></i> Paper </a>
         </td>
       </tr>
     </tbody></table>
@@ -483,12 +488,11 @@ I focus on <font color="#078CDD"><b>compressed vision</b></font>, <font color="#
         <td style="padding:20px;width:75%;vertical-align:middle">
           <strong>Can you find a face in a HEVC bitstream?</strong>
           <br><br>
-          <strong>Saeed Ranjbar Alvar</strong>, H Choi, Ivan V. Bajić
+          <strong>S. Ranjbar Alvar</strong>, H. Choi, I. V. Bajić
           <br>
           <em>IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2018</em>
           <br>
-          <a href="https://arxiv.org/abs/1710.10736" class="paper-link"> <i class="fa-brands fa-arxiv"></i> arXiv </a>
-          <a href="#" class="paper-link"> <i class="fab fa-github"></i> Code </a>
+          <a href="https://arxiv.org/abs/1710.10736" class="paper-link"> <i class="fa-brands fa-arxiv"></i> Paper </a>
         </td>
       </tr>
     </tbody></table>
@@ -501,12 +505,11 @@ I focus on <font color="#078CDD"><b>compressed vision</b></font>, <font color="#
         <td style="padding:20px;width:75%;vertical-align:middle">
           <strong>DFTS: Deep feature transmission simulator</strong>
           <br><br>
-          H Unnibhavi, H Choi, <strong>Saeed Ranjbar Alvar</strong>, Ivan V. Bajić
+          H. Unnibhavi, H. Choi, <strong>S. Ranjbar Alvar</strong>, I. V. Bajić
           <br>
           <em>Simon Fraser University (Technical Report), 2018</em>
           <br>
-          <a href="#" class="paper-link"> <i class="fas fa-archive"></i> Paper </a>
-          <a href="#" class="paper-link"> <i class="fab fa-github"></i> Code </a>
+          <a href="https://summit.sfu.ca/item/18101" class="paper-link"> <i class="fas fa-archive"></i> Paper </a>
         </td>
       </tr>
     </tbody></table>
@@ -520,30 +523,11 @@ I focus on <font color="#078CDD"><b>compressed vision</b></font>, <font color="#
         <td style="padding:20px;width:75%;vertical-align:middle">
           <strong>On lossless intra coding in HEVC with 3-tap filters</strong>
           <br><br>
-          <strong>Saeed Ranjbar Alvar</strong>, F Kamisli
+          <strong>Saeed Ranjbar Alvar</strong>, Fatih Kamisli
           <br>
           <em>Signal Processing: Image Communication 47, 2016</em>
           <br>
-          <a href="#" class="paper-link"> <i class="fas fa-archive"></i> Paper </a>
-          <a href="#" class="paper-link"> <i class="fab fa-github"></i> Code </a>
-        </td>
-      </tr>
-    </tbody></table>
-
-    <table width="100%" align="center" border="0" cellpadding="20"><tbody>
-      <tr>
-        <td style="padding:20px;width:25%;vertical-align:middle">
-            <div class="placeholder-thumb"><i class="fas fa-tachometer-alt"></i></div>
-        </td>
-        <td style="padding:20px;width:75%;vertical-align:middle">
-          <strong>A novel fast search motion estimation algorithm in video coding</strong>
-          <br><br>
-          <strong>Saeed Ranjbar Alvar</strong>, M Abdollahzadeh, H Seyedarabi
-          <br>
-          <em>IEEE 23rd International Symposium on Industrial Electronics (ISIE), 2014</em>
-          <br>
-          <a href="#" class="paper-link"> <i class="fas fa-archive"></i> Paper </a>
-          <a href="#" class="paper-link"> <i class="fab fa-github"></i> Code </a>
+          <a href="https://www.sciencedirect.com/science/article/abs/pii/S0923596516300923" class="paper-link"> <i class="fas fa-archive"></i> Paper </a>
         </td>
       </tr>
     </tbody></table>
@@ -558,6 +542,8 @@ I focus on <font color="#078CDD"><b>compressed vision</b></font>, <font color="#
         </td>
       </tr>
     </tbody></table>
+
+    <p style="text-align:center;font-size:small;margin-top:12px;"><small>Last updated: January 2, 2026</small></p>
 
   </td>
 </tr>
